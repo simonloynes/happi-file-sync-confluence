@@ -6,6 +6,8 @@ todo.md
 dist/
 AGENTS.md
 .vscode
+.cursor
+.DS_Store
 
 # Local development environment
 .env
